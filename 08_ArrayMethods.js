@@ -10,24 +10,47 @@
 // Syntax:
 // array.method((element, index, array) => {})
 
-
+let trainers = ["Monty", "Pavan", "Ajit"]
 //!1) forEach(fn(element,index,array))
 // Used to perform an action on each element of an array.
 // It does NOT create a new array.
 // It always returns undefined.
-
+trainers.forEach((element, index, array) => {
+  console.log(element+" 💥")
+  console.log(element.length)
+  console.log(element.at(0))
+  console.log(element.toUpperCase())
+console.log(index)
+console.log(array)
+})
 
 //!2) map(fn(element,index,array))
 // Used to transform each element.
 // Creates and returns a NEW array.
 // Original array remains unchanged.
-
+trainers.map((element, index, array) => {
+  console.log(element + " 💥")
+  console.log(element.length)
+  console.log(element.at(0))
+  console.log(element.toUpperCase())
+console.log(index)
+console.log(array)
+})
 
 
 //!forEach() vs map()
-
+// let num = [1, 2, 3]
 
 //*Difference
+// let output1 = num.forEach((ele) => {
+//   return ele * 2
+// })
+// console.log(output1) //undefined
+
+// let output2 = num.map((ele) => {
+//   return ele * 2
+// })
+// console.log(output2) //[2,4,6]
 
 /*
 forEach()
@@ -43,17 +66,24 @@ Returns a new array.
 Does not modify original array.
 */
 
+let marks = [45, 25, 10, 36]
 
 //!3) filter(fn(element,index,array))
 // Used to select elements based on a condition.
 // Returns a NEW array containing only matched elements.
-
+let result1 = marks.filter((ele) => {
+  return ele>25
+})
+console.log(result1) //[45,36]
 
 
 //!4) find(fn(element,index,array))
 // Used to find the FIRST matching element.
 // Returns a single value, not an array.
-
+let result2 = marks.find((ele) => {
+  return ele>25
+})
+console.log(result2) //45
 
 
 //*Difference
