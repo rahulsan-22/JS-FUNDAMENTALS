@@ -42,15 +42,15 @@ console.log(array)
 // let num = [1, 2, 3]
 
 //*Difference
-// let output1 = num.forEach((ele) => {
-//   return ele * 2
-// })
-// console.log(output1) //undefined
+let output1 = num.forEach((ele) => {
+  return ele * 2
+})
+console.log(output1) //undefined
 
-// let output2 = num.map((ele) => {
-//   return ele * 2
-// })
-// console.log(output2) //[2,4,6]
+let output2 = num.map((ele) => {
+  return ele * 2
+})
+console.log(output2) //[2,4,6]
 
 /*
 forEach()
